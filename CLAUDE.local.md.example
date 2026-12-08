@@ -1,0 +1,7 @@
+# Local notes (copy to CLAUDE.local.md, which is gitignored)
+
+Private, machine-specific notes for Claude. Never put real secrets here either.
+
+- Local dev server runs on port <<3000>>.
+- Test account: <<user@example.test>> (password lives in my password manager, not here).
+- <<Debugging tip specific to my machine>>

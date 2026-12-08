@@ -1,0 +1,22 @@
+# Claude Code: personal, never commit
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/logs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python bytecode (hook scripts)
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
